@@ -48,7 +48,7 @@ h1{font-size:clamp(32px,3.5vw,52px);line-height:1.12;text-wrap:balance}
 .text h1+p{margin-top:26px}
 .text p+p{margin-top:.9em}
 .world{--ground:#ffc7a3;color:#2a1540}
-.duels{--ground:#2b1548;--focus:28% 40%}
+.duels{--ground:#2b1548;--focus:70% 45%}
 .collaborate{--ground:#7d1560;--focus:40% 50%}
 dl{margin:28px 0 34px}
 dl div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:4px 16px;padding:15px 0;background:var(--dots) 0 0/10px 5px repeat-x}
